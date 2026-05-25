@@ -1,1 +1,1 @@
-# blazor-dbz-api-id-personagem-
+# blazor-dbz-api-id-personagem
